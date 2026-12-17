@@ -1,0 +1,15 @@
+{
+  "name": "nightwatch-agent",
+  "version": "1.0.0",
+  "description": "Overnight repo patrol agent",
+  "type": "module",
+  "scripts": {
+    "start": "node src/run.mjs",
+    "once": "node src/run.mjs --once",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.5.0"
+  },
+  "license": "MIT"
+}
