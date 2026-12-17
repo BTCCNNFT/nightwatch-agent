@@ -56,7 +56,7 @@ NightWatch persists checkpoints to disk (`state/checkpoint.json`) after every ro
 - **SonarQube Cloud** quality gate via `sonar-project.properties`.
   Project dashboard:
   https://sonarcloud.io/project/overview?id=BTCCNNFT_nightwatch-agent
-  (Automatic Analysis runs on every push to `main`.)
+  (Automatic Analysis runs on every push to the default branch.)
 
 ## Run status
 
