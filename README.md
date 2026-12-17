@@ -54,6 +54,17 @@ NightWatch persists checkpoints to disk (`state/checkpoint.json`) after every ro
   triages scan findings with tools, `reporterAgent` writes and saves the
   morning report with a tool.
 - **SonarQube Cloud** quality gate via `sonar-project.properties`.
+  Project dashboard:
+  https://sonarcloud.io/project/overview?id=BTCCNNFT_nightwatch-agent
+  (Automatic Analysis runs on every push to `main`.)
+
+## Run status
+
+The unattended patrol loop runs every 15 minutes. Live state
+(`state/checkpoint.json`, `state/rounds.jsonl`) and generated morning
+reports are written locally at runtime and intentionally not committed;
+the repository contains the code, tests, and configuration needed to
+reproduce the run from a clean checkout.
 
 ## Pull the plug
 
